@@ -1,0 +1,29 @@
+name: Problem or test result
+description: Tell me how FrameRush runs on your phone
+body:
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and memory
+      placeholder: Nothing Phone (2a), 8 GB
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      placeholder: "16"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game, and its FPS before and with FrameRush
+      placeholder: Genshin Impact, 24 to 60
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: This page is public. Please don't post phone numbers, account names or other private details, also not in screenshots.
+    validations:
+      required: true
