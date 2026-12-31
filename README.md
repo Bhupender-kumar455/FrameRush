@@ -20,6 +20,17 @@ Your phone can show 60 or 90 FPS, but many games draw far fewer. FrameRush looks
 `dfa00ae9b03c4c1f6652f44df9d7379e1e4717c6be3f025846edd8e9039491f9`
 </details>
 
+### Newer: 0.5 beta, not yet tried on a phone
+
+**[Download FrameRush 0.5 beta](https://github.com/Bhupender-kumar455/FrameRush/raw/main/FrameRush-0.5-beta.apk)** (5.5 MB)
+
+Adds screenshots, colour looks, ping in the stats, a device report for bug reports and a notice when there is a new version. If something doesn't work, please report it. To go back to 0.4 you have to uninstall first.
+
+<details><summary>Check the file (SHA-256)</summary>
+
+`d595dc69e433f55b80416a9bba3a4bf9bca84a70e6cdb06b18d21ef7659c1c67`
+</details>
+
 ## Set up once
 
 1. Install the APK. Android asks you to allow installs from your browser or file manager.
@@ -39,6 +50,7 @@ After a restart of the phone, open FrameRush on Wi-Fi with Wireless debugging on
 - **It costs heat and battery.** Use a phone cooler for long games.
 - **Small flaws can show** around fast movement, because the added frames are worked out and not drawn by the game.
 - **Big games can fill the memory.** Android may then close FrameRush. Close other apps before you play.
+- **What 0.5 sends over the internet.** When it starts, it reads a version file from this page on GitHub. If you add Ping to the stats, it opens a connection to 1.1.1.1 (Cloudflare) to time it. It sends nothing about you or your phone.
 - **Check your game's rules.** FrameRush doesn't change the game or its files, but online games can ban accounts for apps they haven't allowed.
 
 ## Tell me what happens
